@@ -26,6 +26,8 @@ Highly motivated Computer Science Engineering student with a strong foundation i
 
 ## 🌐 Live demos
 
+- [StudyGenie AI](https://huggingface.co/spaces/Puli/StudyGenie-AI): study assistant for summaries, quizzes and questions ([code](https://github.com/PuliHarshith/studygenie-ai)).
+- [Diabetes Risk Predictor](https://huggingface.co/spaces/Puli/diabetes_prediction): a study project, not medical advice ([code](https://github.com/PuliHarshith/diabetes-prediction)).
 - [Voice Doctor Agent](https://puliharshith.github.io/voice-doctor-agent/): Voice AI appointment assistant with a live dashboard. The demo is read-only with sample data.
 - [Wayfare](https://puliharshith.github.io/wayfare/): Travel-agency CRM. The demo is the dashboard with sample data.
 - [AI Automation Hub](https://puliharshith.github.io/ai-automation-hub/): Describe an automation and keep a list of them. The demo does not execute them.
